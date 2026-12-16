@@ -1,5 +1,5 @@
 const prefix = 'mi-nutricion-v';
-const version = prefix + '2';
+const version = prefix + '3';
 const files = ['./','./index.html','./manifest.webmanifest','./180.png','./192.png','./512.png'];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
